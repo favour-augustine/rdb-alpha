@@ -48,3 +48,5 @@ pwd
 ls --color=auto
 cd test
 pwd
+lst
+ls --color=auto
