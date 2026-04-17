@@ -128,3 +128,4 @@ mv menlo.font menlo.otf
 ls --color=auto
 mkdir font
 mkdir fonts
+ls --color=auto
