@@ -174,3 +174,5 @@ mv footer.jpeg client/assets/images
 mv images/fooer.jpeg client/assets/images
 mv images/footer.jpeg client/assets/images
 find
+rmdir font
+rmdir images
