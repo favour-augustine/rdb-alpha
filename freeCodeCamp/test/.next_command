@@ -197,3 +197,4 @@ find clients/assets/fonts
 find client.
 findclient
 find client/assets/fonts
+touch client/assets/fonts/lato-bold.ttf
