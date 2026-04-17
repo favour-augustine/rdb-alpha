@@ -176,3 +176,5 @@ mv images/footer.jpeg client/assets/images
 find
 rmdir font
 rmdir images
+rm website/images
+rm images/background.jpg
