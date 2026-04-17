@@ -141,3 +141,7 @@ mkdir client/src
 mv index.html client/src
 find
 mv index.js client/src
+mv style.css clientt/src
+mc style.css client/src
+mv style.css client/src
+mv styles.css client/src
