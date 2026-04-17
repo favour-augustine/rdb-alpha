@@ -227,3 +227,4 @@ find -name toms-website
 find
 find toms-website
 find website-boilerplate
+clear
